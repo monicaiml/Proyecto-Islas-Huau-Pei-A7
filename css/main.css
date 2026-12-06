@@ -1,0 +1,212 @@
+
+/* Fuentes */
+@font-face {
+    font-family: "Main title";
+    src: url("../fonts/Lato-Thin.ttf") format("truetype");
+}
+
+@font-face {
+    font-family: Text;
+    src: url("../fonts/Lato-Light.ttf") format("truetype");
+}
+
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Página */
+body {
+    font-family: Text, sans-serif;
+    padding: 1rem;
+    color: #2d3c49;
+}
+
+.container {
+    width: 100%;
+    max-width: 800px;
+    margin: auto;
+}
+
+/* Cabecera */
+.header {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem 0;
+    width: 100%;
+}
+
+.logo {
+    flex: 1;
+    min-width: 0;
+}
+
+.logo img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+.title {
+    flex: 4;
+    min-width: 0;
+    text-align: right;
+    text-transform: uppercase;
+}
+
+.title h1 {
+    font-family: "Main title", sans-serif;
+    font-size: 2.5rem;
+    color: #bcbbbb;
+    padding-top: 1.5rem;
+}
+
+.title h3 {
+    font-size: small;
+}
+
+/* Línea */
+hr {
+    border: 0;
+    border-top: 2px solid #bcbbbb;
+    margin-bottom: 1.5rem;
+}
+
+/* Imagen principal */
+.main-image {
+    width: 100%;
+    margin-bottom: 1.5rem;
+}
+
+.main-image img {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+}
+
+/* Featured Work */
+.section-title {
+    font-size: 1.6rem;
+    font-weight: bold;
+    color: #bcbbbb;
+    padding-top: 1rem;
+    padding-bottom: 0.5rem;
+    padding-left: 0.5rem;
+}
+
+/* Proyectos */
+.items-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+}
+
+.item {
+    flex: 1;
+    min-width: 0;
+    text-align: center;
+}
+
+.item img {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    margin-bottom: 0.4rem;
+}
+
+.item h3 {
+    text-transform: uppercase;
+    font-size: 1.6rem;
+    color: #747704;
+}
+
+.item a {
+    text-decoration: none;
+    font-weight: bold;
+    font-size: smaller;
+    color: #747704;
+}
+
+/* Diseño móvil */
+@media screen and (max-width: 400px) {
+
+    body {
+        padding: 0.5rem;
+    }
+
+    .container {
+        width: 100%;
+    }
+
+    .header {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: nowrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+        padding: 0.5rem 0;
+    }
+
+    .logo {
+        flex: 0 0 80px;
+        min-width: 0;
+    }
+
+    .logo img {
+        display: block;
+        width: 100%;
+        max-width: 80px;
+        height: auto;
+    }
+
+    .title {
+        flex: 1;
+        min-width: 0;
+        text-align: right;
+    }
+
+    .title h1 {
+        font-size: 1.2rem;
+    }
+
+    .title h3 {
+        font-size: 0.8rem;
+    }
+
+    hr {
+        margin-bottom: 0.8rem;
+    }
+
+    .main-image {
+        margin-bottom: 0.8rem;
+    }
+
+    .section-title {
+        font-size: 1.4rem;
+        margin-bottom: 0.6rem;
+        text-align: center;
+    }
+
+    .items-container {
+        flex-direction: column;
+        align-items: center;
+        gap: 0.5rem;
+    }
+
+    .item {
+        width: 200px;
+        max-width: 100%;
+        flex: none;
+    }
+
+    .item:last-child {
+        margin-bottom: 0;
+        padding-bottom: 0;
+    }
+}
