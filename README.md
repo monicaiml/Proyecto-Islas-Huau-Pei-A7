@@ -42,4 +42,4 @@ Abrir el archivo `index.html` en un navegador o utilizar Live Server desde Visua
 
 ## 🔗 Repositorio
 
-[Ver código fuente en GitHub](https://github.com/iesgrao-daw-2627/isamarlop2-ud2-s2-a7)
+[Ver código fuente en GitHub](https://github.com/monicaiml/Proyecto-Islas-Huau-Pei-A7)
